@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "933063499467",
+    "project_id": "talknest-2712e",
+    "storage_bucket": "talknest-2712e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:933063499467:android:e11c0df07e20c054fa054e",
+        "android_client_info": {
+          "package_name": "com.example.talknest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEA6m1039nlKmX9CbCo1OkDEZVmOqqU8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

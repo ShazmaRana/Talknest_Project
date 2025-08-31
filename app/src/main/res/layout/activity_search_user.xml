@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".SearchUserActivity">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/purple"
+        android:padding="10dp"
+        android:id="@+id/toolbar">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Search User"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginStart="10dp"
+            android:layout_centerVertical="true"
+            android:id="@+id/other_username"
+             android:layout_toRightOf="@+id/back_btn"
+            />
+
+
+
+
+        <ImageButton
+            android:id="@+id/back_btn"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:padding="20dp"
+            android:background="@color/fui_transparent"
+            app:tint = "@color/white"
+            android:src="@drawable/baseline_arrow_back_24" />
+
+
+    </RelativeLayout>
+
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_below="@+id/toolbar"
+    android:id="@+id/searchUser_layout">
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background = "@drawable/rounded_edittext"
+        android:layout_margin="10dp"
+        android:hint="Username"
+        android:padding="10dp"
+        android:elevation="4dp"
+        android:id="@+id/saarchUser_View"
+        android:layout_toLeftOf="@+id/searchUser_btn"/>
+
+    <ImageButton
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/baseline_search_24"
+        android:layout_alignParentEnd="true"
+       android:layout_centerVertical="true"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        app:tint="@color/purple"
+        android:padding="4dp"
+        android:layout_margin="10dp"
+        android:id="@+id/searchUser_btn"/>
+
+
+</RelativeLayout>
+
+<androidx.recyclerview.widget.RecyclerView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_below="@+id/searchUser_layout"
+    android:padding="10dp"
+    android:id="@+id/searchUser_recycler"/>
+
+
+</RelativeLayout>
